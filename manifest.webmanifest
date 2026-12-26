@@ -1,0 +1,14 @@
+{
+  "name": "Lendly: remember who has your things",
+  "short_name": "Lendly",
+  "description": "Keep track of the things and money you lend and borrow: who has what, what is late, repayments and kind reminders. Private and offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4fa",
+  "theme_color": "#4b45b5",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
