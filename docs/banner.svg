@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ecebfb"/><stop offset="1" stop-color="#dcdaf6"/></linearGradient>
+  </defs>
+  <rect width="1280" height="400" rx="28" fill="url(#bg)"/>
+  <circle cx="1160" cy="50" r="150" fill="#4b45b5" opacity=".07"/>
+  <circle cx="700" cy="400" r="120" fill="#d9861c" opacity=".08"/>
+
+  <text x="80" y="170" font-size="84" font-weight="800" fill="#25215f">Lendly</text>
+  <text x="82" y="222" font-size="30" fill="#3d3a74">Remember who has your things.</text>
+  <text x="82" y="282" font-size="21" fill="#55527f">Things and money you lend or borrow · due dates · repayments · balances per person</text>
+  <text x="82" y="318" font-size="21" fill="#55527f">Kind reminders to share · offline · English, Français, العربية</text>
+
+  <g transform="translate(800 64)">
+    <rect width="400" height="124" rx="22" fill="#fff" stroke="#dcdcea"/>
+    <rect x="22" y="30" width="56" height="56" rx="16" fill="#e3e1fa"/>
+    <path d="M38 42h17a5 5 0 0 1 5 5v26H45a5 5 0 0 1-5-5zM40 66a5 5 0 0 1 5-5h15" fill="none" stroke="#4b45b5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="76" cy="84" r="8" fill="#4b45b5" stroke="#fff" stroke-width="3"/>
+    <text x="96" y="56" font-size="22" font-weight="700" fill="#1c1b33">The Little Prince</text>
+    <text x="96" y="84" font-size="16" fill="#5d5c78">Lent to Yasmine · 23 days</text>
+    <rect x="290" y="38" width="88" height="28" rx="14" fill="#f8e1db"/>
+    <text x="334" y="58" font-size="14" font-weight="700" fill="#b8432f" text-anchor="middle">3 days late</text>
+  </g>
+  <g transform="translate(800 206)">
+    <rect width="400" height="130" rx="22" fill="#fff" stroke="#dcdcea"/>
+    <rect x="22" y="30" width="56" height="56" rx="16" fill="#fcecd6"/>
+    <rect x="36" y="46" width="28" height="20" rx="4" fill="none" stroke="#c47614" stroke-width="3.2"/>
+    <circle cx="50" cy="56" r="4" fill="none" stroke="#c47614" stroke-width="3"/>
+    <circle cx="76" cy="84" r="8" fill="#c47614" stroke="#fff" stroke-width="3"/>
+    <text x="96" y="56" font-size="22" font-weight="700" fill="#1c1b33">6 000 DZD left</text>
+    <text x="96" y="84" font-size="16" fill="#5d5c78">Borrowed from Karim</text>
+    <rect x="96" y="100" width="280" height="10" rx="5" fill="#e8e8f3"/>
+    <rect x="96" y="100" width="112" height="10" rx="5" fill="#c47614"/>
+  </g>
+</svg>
